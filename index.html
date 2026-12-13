@@ -1,0 +1,149 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fourteen live projects by psraghothamrao8</title>
+<meta name="description" content="Hackathon builds and tools by psraghothamrao8, each running online. Open any demo from one page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav__row">
+    <a class="nav__brand" href="#top">psraghothamrao8</a>
+    <form class="nav__search" role="search" onsubmit="return false">
+      <label class="visually-hidden" for="q">Find a project</label>
+      <input id="q" type="search" placeholder="Find a project" autocomplete="off">
+    </form>
+    <a class="nav__link" href="https://github.com/psraghothamrao8">GitHub</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="container">
+    <h1>Fourteen projects. Open any.</h1>
+    <p class="lead">Hackathon builds and tools that run online. Pick one and it opens.</p>
+    <p class="actions">
+      <a class="btn btn--primary" href="#board">Open the board</a>
+      <a class="btn" href="#start">Start with three</a>
+    </p>
+  </div>
+  <div class="container">
+    <figure class="hero__shot" data-slot="hero" data-alt="Wick Shield running live on Solana devnet">
+      <img src="images/wickshield-home-desktop.png" width="1440" height="900" alt="Wick Shield running live on Solana devnet" fetchpriority="high">
+    </figure>
+  </div>
+</section>
+
+<section class="band band--ink" id="board">
+  <div class="container">
+    <h2>The board</h2>
+    <p class="count" id="count" aria-live="polite">14 projects</p>
+    <table class="board">
+      <thead>
+        <tr><th scope="col">Project</th><th scope="col">What it does</th><th scope="col">Kind</th><th scope="col"><span class="visually-hidden">Demo</span></th></tr>
+      </thead>
+      <tbody id="rows">
+        <tr><th scope="row">RAD-SMART</th><td>Plans a radiotherapy machine&rsquo;s day.</td><td class="kind">Hackathon</td><td><a class="open" href="https://psraghothamrao8.github.io/RAD-SMART/" aria-label="Open RAD-SMART">Open</a></td></tr>
+        <tr><th scope="row">ClaimAudit</th><td>Audits a hospital bill on your device.</td><td class="kind">Hackathon</td><td><a class="open" href="https://psraghothamrao8.github.io/claimaudit/" aria-label="Open ClaimAudit">Open</a></td></tr>
+        <tr><th scope="row">Wick Shield</th><td>Liquidation cover for perps on Solana.</td><td class="kind">Hackathon</td><td><a class="open" href="https://psraghothamrao8.github.io/wick-shield/" aria-label="Open Wick Shield">Open</a></td></tr>
+        <tr><th scope="row">Cablese</th><td>Turns emergency reports into short codegrams.</td><td class="kind">Hackathon</td><td><a class="open" href="https://psraghothamrao8.github.io/cablese/" aria-label="Open Cablese">Open</a></td></tr>
+        <tr><th scope="row">AeroGuard</th><td>Voice agent that catches runway incursions.</td><td class="kind">Hackathon</td><td><a class="open" href="https://psraghothamrao8.github.io/aeroguard/" aria-label="Open AeroGuard">Open</a></td></tr>
+        <tr><th scope="row">SwapCheck</th><td>Vets a supplier&rsquo;s part swap early.</td><td class="kind">Hackathon</td><td><a class="open" href="https://psraghothamrao8.github.io/swapcheck/" aria-label="Open SwapCheck">Open</a></td></tr>
+        <tr><th scope="row">ChitChatTalks</th><td>Browser chat with no backend.</td><td class="kind">Tool</td><td><a class="open" href="https://psraghothamrao8.github.io/chitchattalks/" aria-label="Open ChitChatTalks">Open</a></td></tr>
+        <tr><th scope="row">Intraday alerts</th><td>Filing alerts for NSE and BSE.</td><td class="kind">Tool</td><td><a class="open" href="https://psraghothamrao8.github.io/intraday-alerts/" aria-label="Open Intraday alerts">Open</a></td></tr>
+        <tr><th scope="row">Stock market</th><td>Research engine for Indian equities.</td><td class="kind">Tool</td><td><a class="open" href="https://psraghothamrao8.github.io/stock_market/" aria-label="Open Stock market">Open</a></td></tr>
+        <tr><th scope="row">EduPath CRM</th><td>A CRM for a course business.</td><td class="kind">Learning</td><td><a class="open" href="https://psraghothamrao8.github.io/edupath-crm/" aria-label="Open EduPath CRM">Open</a></td></tr>
+        <tr><th scope="row">Learn AI</th><td>Visual labs for deep learning calculus.</td><td class="kind">Learning</td><td><a class="open" href="https://psraghothamrao8.github.io/learn_ai/" aria-label="Open Learn AI">Open</a></td></tr>
+        <tr><th scope="row">DevOps prep lab</th><td>A simulated lab for interview practice.</td><td class="kind">Learning</td><td><a class="open" href="https://psraghothamrao8.github.io/devops-prep-lab/" aria-label="Open DevOps prep lab">Open</a></td></tr>
+        <tr><th scope="row">Docker learn</th><td>Flask through Docker, Jenkins, Kubernetes.</td><td class="kind">Learning</td><td><a class="open" href="https://psraghothamrao8.github.io/docker_learn/" aria-label="Open Docker learn">Open</a></td></tr>
+        <tr><th scope="row">HMI and IVI practice</th><td>Car infotainment testing practice.</td><td class="kind">Learning</td><td><a class="open" href="https://psraghothamrao8.github.io/hmi-ivi-mock-practice/" aria-label="Open HMI and IVI practice">Open</a></td></tr>
+      </tbody>
+    </table>
+    <p class="none" id="none" hidden>Nothing matches. Clear the search to see all fourteen.</p>
+  </div>
+</section>
+
+<section class="start" id="start">
+  <div class="container">
+    <h2>Start with three</h2>
+    <div class="bento">
+      <article class="tile tile--wide">
+        <figure class="shot" data-slot="claimaudit" data-alt="ClaimAudit: load a demo bill and watch the audit run">
+          <img src="images/claimaudit-home-desktop.png" width="1440" height="900" alt="ClaimAudit: load a demo bill and watch the audit run" loading="lazy">
+        </figure>
+        <h3>ClaimAudit</h3>
+        <p>Press one button, and a sample hospital bill is audited in about ten seconds. No sign-in.</p>
+        <a class="btn btn--primary" href="https://psraghothamrao8.github.io/claimaudit/">Open ClaimAudit</a>
+      </article>
+      <article class="tile">
+        <figure class="shot" data-slot="wick" data-alt="Wick Shield price chart and position form">
+          <img src="images/wickshield-home-desktop.png" width="1440" height="900" alt="Wick Shield price chart and position form" loading="lazy">
+        </figure>
+        <h3>Wick Shield</h3>
+        <p>Enter a position and see what the cover costs.</p>
+        <a class="btn" href="https://psraghothamrao8.github.io/wick-shield/">Open Wick Shield</a>
+      </article>
+      <article class="tile">
+        <figure class="shot" data-slot="cablese" data-alt="Cablese turning an emergency report into a codegram">
+          <img src="images/cablese-home-desktop.png" width="1440" height="900" alt="Cablese turning an emergency report into a codegram" loading="lazy">
+        </figure>
+        <h3>Cablese</h3>
+        <p>Fill in a report and get a codegram that fits one message.</p>
+        <a class="btn" href="https://psraghothamrao8.github.io/cablese/">Open Cablese</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="code">
+  <div class="container">
+    <h2>Code only, for now</h2>
+    <p class="lead">These have no web demo yet. The source is public.</p>
+    <ul class="cells">
+      <li><a href="https://github.com/psraghothamrao8/tagada">Tagada<span>Receivables agent for small businesses</span></a></li>
+      <li><a href="https://github.com/psraghothamrao8/pulli">Pulli<span>Draw a kolam on your own floor</span></a></li>
+      <li><a href="https://github.com/psraghothamrao8/mandate">Mandate<span>Spending limits for AI agents</span></a></li>
+      <li><a href="https://github.com/psraghothamrao8/conway">Conway<span>Simulate a reorg before you ship it</span></a></li>
+      <li><a href="https://github.com/psraghothamrao8/tasksmith">Tasksmith<span>Verified coding tasks, built automatically</span></a></li>
+      <li><a href="https://github.com/psraghothamrao8/chalkmark">Chalkmark<span>A daily cave descent on Reddit</span></a></li>
+      <li><a href="https://github.com/psraghothamrao8/post-cover">Post cover<span>A voice agent that repairs guard rosters</span></a></li>
+      <li><a href="https://github.com/psraghothamrao8/stakelock">Stakelock<span>Keep a deposit by staying off your phone</span></a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="container">
+    <p class="foot__line">Every demo here runs online.</p>
+    <p><a href="https://github.com/psraghothamrao8">All the code is on GitHub</a></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var q = document.getElementById('q'), rows = document.querySelectorAll('#rows tr'),
+      count = document.getElementById('count'), none = document.getElementById('none');
+  q.addEventListener('input', function () {
+    var t = q.value.trim().toLowerCase(), n = 0;
+    rows.forEach(function (r) {
+      var hit = !t || r.textContent.toLowerCase().indexOf(t) > -1;
+      r.hidden = !hit; if (hit) n++;
+    });
+    count.textContent = n + (n === 1 ? ' project' : ' projects');
+    none.hidden = n !== 0;
+    if (t) document.getElementById('board').scrollIntoView();
+  });
+})();
+</script>
+</body>
+</html>
+
